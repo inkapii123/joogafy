@@ -6,7 +6,7 @@
   </head>
   <body>
     <header>
-      <h1>joogafy</h1>
+      <h1><a href="<?=BASEURL?>">joogafy</a></h1>
     </header>
     <section>
       <?=$this->section('content')?>
