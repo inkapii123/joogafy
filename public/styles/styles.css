@@ -83,3 +83,35 @@ footer {
 .tapahtumat > div > div:nth-child(3) {
   text-align: right;
 }
+
+form > div {
+  display: flex;
+  flex-direction: column;
+  margin-top: 0.5rem;
+}
+
+input {
+  border: 1px solid #999;
+  border-radius: 0.3rem;
+  padding: 0.45rem;
+  font-size: 1rem;
+}
+
+input[type=submit] {
+  padding: 0.5rem 3rem;
+  border-radius: 0.3rem;
+  background-color: #F7C7D9; /* baby pink */
+  color: #5C3A21; /* tumma ruskea */
+  font-weight: bold;
+  min-width: 12rem;
+  margin: 1rem auto;
+  border: none;
+  cursor: pointer;
+  display: block;
+  transition: background-color 0.3s ease;
+}
+
+input[type=submit]:hover {
+  background-color: #E9B5C3; /* vähän tummempi vaaleanpunainen hover-efektiin */
+}
+
