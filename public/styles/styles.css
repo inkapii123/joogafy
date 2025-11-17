@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;600&display=swap');
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-family: 'Lora', serif;
+  background: linear-gradient(120deg, #5a4638 0%, #ffb6c1 70%, #ffd6dc 100%);
+  /* Kylmä ruskea (#5a4638), baby pink (#ffb6c1) ja vielä vaaleampi pinkki (#ffd6dc) */
+  color: #f5f0e6; /* vaalea teksti */
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #fbe8f0; /* baby pink vaalea tausta */
+  min-height: 100vh;
+  max-width: 40rem;
+  margin: 0 auto;
+  box-shadow: 0 0 25px rgba(88, 43, 0, 0.5); /* kylmän ruskea varjo */
+  color: #5a341f; /* tummanruskea teksti, kontrastia taustaan */
+  font-family: 'Lora', serif;
+}
+
+header {
+  background-color: #5a341f; /* tummanruskea */
+  padding: 1rem 1.5rem;
+  color: #fbe8f0; /* baby pink - vaalea teksti */
+  font-family: 'Lora', serif;
+}
+
+header h1 {
+  font-size: 3rem;
+  font-weight: 400; /* normaalipaino Lora-fontille */
+  margin-left: 0.5rem;
+  color: #fbe8f0; /* baby pink, että teksti erottuu headerista */
+  font-family: 'Lora', serif;
+}
+
+header a {
+  color: #6a4f4b; /* tummanruskea, sopii teemaan */
+  text-decoration: none;
+  font-weight: 600; /* vähän paksumpi, näkyy hyvin */
+  font-family: 'Lora', serif;
+}
+
+header a:hover {
+  color: #fbe8f0; /* baby pink hover-efekti */
+  text-decoration: underline;
+}
+
+section {
+  padding: 1.5rem 1rem 1rem 1rem;
+}
+
+section h1 {
+  margin-bottom: 1rem;
+}
+
+hr {
+  border: none;
+  border-top: solid #1B1B3A 2px;
+  margin: 1rem;
+}
+
+footer {
+  font-size: 0.8rem;
+  text-align: center;
+  color: #6a4f4b; /* tummanruskea teksti */
+  background-color: #fbe8f0; /* baby pink tausta */
+  padding: 1rem 0;
+}
+
+.tapahtumat > div {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.tapahtumat > div > div:nth-child(3) {
+  text-align: right;
+}
