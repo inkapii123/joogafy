@@ -115,3 +115,8 @@ input[type=submit]:hover {
   background-color: #E9B5C3; /* vähän tummempi vaaleanpunainen hover-efektiin */
 }
 
+.error {
+  color: red;
+  font-size: 0.8rem;
+}
+
