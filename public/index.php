@@ -35,10 +35,12 @@ require_once '../src/init.php';
         $formdata = cleanArrayData($_POST);
         require_once CONTROLLER_DIR . 'tili.php';
         $tulos = lisaaTili($formdata);
+        // ... switch-lauseen alku säilyy sellaisenaan
         if ($tulos['status'] == "200") {
-          echo "Tili on luotu tunnisteella $tulos[id]";
+          echo $templates->render('tili_luotu', ['formdata' => $formdata]);
           break;
         }
+        // ... switch-lauseen loppu säilyy sellaisenaan
         echo $templates->render('lisaa_tili', ['formdata' => $formdata, 'error' => $tulos['error']]);
         break;
       } else {
