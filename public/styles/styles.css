@@ -120,3 +120,12 @@ input[type=submit]:hover {
   font-size: 0.8rem;
 }
 
+/*kursori*/
+
+body {
+  cursor: url('../../lootus1.png') 16 16, auto;
+}
+
+a:hover, button:hover, input:hover {
+  cursor: url('../../lootus2.png') 16 16, pointer;
+}
