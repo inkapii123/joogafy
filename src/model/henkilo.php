@@ -7,4 +7,8 @@ function lisaaHenkilo($nimi, $email, $salasana) {
     return DB::lastInsertId();
 }
 
+function haeHenkiloSahkopostilla($email) {
+    return DB::run('SELECT * FROM henkilo2 WHERE email = ?;', [$email])->fetchAll();
+}
+
 ?>
