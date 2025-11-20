@@ -123,9 +123,27 @@ input[type=submit]:hover {
 /*kursori*/
 
 body {
-  cursor: url('../../lootus1.png') 16 16, auto;
+  cursor: url('lootus1.png') 16 16, auto;
 }
 
-a:hover, button:hover, input:hover {
-  cursor: url('../../lootus2.png') 16 16, pointer;
+
+
+.info { 
+  background-color: #f9e8eb; /* hyvin vaalea baby pink */
+  border: 1px solid #6b4c4c; /* tumma ruskea */
+  border-radius: 0.5rem;
+  padding: 1rem;
+  margin: 1rem;
+  text-align: center;
+  color: #5a3d3d; /* hieman tummempi ruskea teksti */
+}
+
+.info a {
+  color: #b5769d; /* vaaleanpunainen sävy */
+  text-decoration: none;
+}
+
+.info a:hover {
+  text-decoration: underline;
+  color: #975579; /* teemamme vahvempi pinkki hoverissa */
 }
