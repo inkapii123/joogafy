@@ -27,10 +27,16 @@ body {
 }
 
 header {
-  background-color: #5a341f; /* tummanruskea */
+  background-color: #f9eff6; /* vaalea lootuksen sävy */
   padding: 1rem 1.5rem;
-  color: #fbe8f0; /* baby pink - vaalea teksti */
-  font-family: 'Lora', serif;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.9rem;
+  border-bottom: 2px solid #dba3c4; /* pehmeä lila-pinkki korostus */
+  border-radius: 0 0 1rem 1rem;
+  box-shadow: 0 4px 10px rgba(150, 90, 130, 0.15);
 }
 
 header h1 {
@@ -49,7 +55,7 @@ header a {
 }
 
 header a:hover {
-  color: #fbe8f0; /* baby pink hover-efekti */
+  color: #ff8ca3 !important; /* baby pink, sopii taustaan */
   text-decoration: underline;
 }
 
@@ -90,14 +96,17 @@ form > div {
   margin-top: 0.5rem;
 }
 
-input {
+input,
+button {
   border: 1px solid #999;
   border-radius: 0.3rem;
   padding: 0.45rem;
   font-size: 1rem;
+  font-family: 'Lora', serif;
 }
 
-input[type=submit] {
+input[type=submit],
+button {
   padding: 0.5rem 3rem;
   border-radius: 0.3rem;
   background-color: #F7C7D9; /* baby pink */
@@ -111,8 +120,9 @@ input[type=submit] {
   transition: background-color 0.3s ease;
 }
 
-input[type=submit]:hover {
-  background-color: #E9B5C3; /* vähän tummempi vaaleanpunainen hover-efektiin */
+input[type=submit]:hover,
+button:hover {
+  background-color: #ff8ca3 !important; /* baby pink hover */
 }
 
 .error {
@@ -120,13 +130,10 @@ input[type=submit]:hover {
   font-size: 0.8rem;
 }
 
-/*kursori*/
-
+/* kursori */
 html, body, * {
   cursor: url('lootus1.png') 16 16, auto !important;
 }
-
-
 
 .info { 
   background-color: #f9e8eb; /* hyvin vaalea baby pink */
@@ -148,35 +155,12 @@ html, body, * {
   color: #975579; /* teemamme vahvempi pinkki hoverissa */
 }
 
-
-header {
-  background-color: #f9eff6; /* vaalea lootuksen sävy */
-  padding: 1rem 1.5rem;
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  align-items: center;
-  font-size: 0.9rem;
-  border-bottom: 2px solid #dba3c4; /* pehmeä lila-pinkki korostus */
-  border-radius: 0 0 1rem 1rem;
-  box-shadow: 0 4px 10px rgba(150, 90, 130, 0.15);
-}
-
-
-
-
-
 /* Yleinen hover-efekti linkeille sivulla */
 a:hover,
 header a:hover,
 header h1:hover {
   color: #ff8ca3 !important; /* baby pink, sopii taustaan */
   text-shadow: 0 0 6px rgba(255, 140, 163, 0.4);
-}
-
-/* Kirjautumisnapin tummempi hover */
-input[type=submit]:hover {
-  background-color: #ff8ca3 !important; /* baby pink, sopii taustaan */
 }
 
 /* Jos logona on linkki (header a h1), voimakkaampi efekti */
@@ -187,17 +171,13 @@ header h1:hover {
   cursor: url('lootus1.png') 16 16, auto;
 }
 
-
-
-input[type=submit], .button {
-}
-
 .flexarea {
   display: flex;
   flex-direction: column;
   align-items: center;
   margin-top: 1rem;
 }
+
 .button {
   text-decoration: none;
 }
