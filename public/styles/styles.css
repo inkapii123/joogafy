@@ -170,19 +170,19 @@ header {
 a:hover,
 header a:hover,
 header h1:hover {
-  color: #b65a85 !important; /* selvästi tummempi pinkki */
-  text-shadow: 0 0 6px rgba(182, 90, 133, 0.4);
+  color: #ff8ca3 !important; /* baby pink, sopii taustaan */
+  text-shadow: 0 0 6px rgba(255, 140, 163, 0.4);
 }
 
 /* Kirjautumisnapin tummempi hover */
 input[type=submit]:hover {
-  background-color: #d98bab !important; /* selvästi tummempi pinkki */
+  background-color: #ff8ca3 !important; /* baby pink, sopii taustaan */
 }
 
 /* Jos logona on linkki (header a h1), voimakkaampi efekti */
 header h1 a:hover,
 header h1:hover {
-  color: #b65a85 !important;
-  text-shadow: 0 0 8px rgba(182, 90, 133, 0.5);
+  color: #ff8ca3 !important;
+  text-shadow: 0 0 8px rgba(255, 140, 163, 0.5);
   cursor: url('lootus1.png') 16 16, auto;
 }
