@@ -147,3 +147,42 @@ html, body, * {
   text-decoration: underline;
   color: #975579; /* teemamme vahvempi pinkki hoverissa */
 }
+
+
+header {
+  background-color: #f9eff6; /* vaalea lootuksen sävy */
+  padding: 1rem 1.5rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.9rem;
+  border-bottom: 2px solid #dba3c4; /* pehmeä lila-pinkki korostus */
+  border-radius: 0 0 1rem 1rem;
+  box-shadow: 0 4px 10px rgba(150, 90, 130, 0.15);
+}
+
+
+
+
+
+/* Yleinen hover-efekti linkeille sivulla */
+a:hover,
+header a:hover,
+header h1:hover {
+  color: #b65a85 !important; /* selvästi tummempi pinkki */
+  text-shadow: 0 0 6px rgba(182, 90, 133, 0.4);
+}
+
+/* Kirjautumisnapin tummempi hover */
+input[type=submit]:hover {
+  background-color: #d98bab !important; /* selvästi tummempi pinkki */
+}
+
+/* Jos logona on linkki (header a h1), voimakkaampi efekti */
+header h1 a:hover,
+header h1:hover {
+  color: #b65a85 !important;
+  text-shadow: 0 0 8px rgba(182, 90, 133, 0.5);
+  cursor: url('lootus1.png') 16 16, auto;
+}
