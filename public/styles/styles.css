@@ -122,8 +122,8 @@ input[type=submit]:hover {
 
 /*kursori*/
 
-body {
-  cursor: url('lootus1.png') 16 16, auto;
+html, body, * {
+  cursor: url('lootus1.png') 16 16, auto !important;
 }
 
 
